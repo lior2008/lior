@@ -3,8 +3,8 @@ import "./globals.css";
 import BackgroundEffect from "@/components/BackgroundEffect";
 
 export const metadata: Metadata = {
-  title: "Video Editor Portfolio",
-  description: "Professional video editing portfolio",
+  title: "VisualsByLior",
+  description: "VisualsByLior",
 };
 
 export default function RootLayout({
